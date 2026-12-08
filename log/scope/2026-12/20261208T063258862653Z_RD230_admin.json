@@ -1,0 +1,10 @@
+{
+ "kind": "scope",
+ "ts": "2026-12-08T06:32:58.862653+00:00",
+ "user": "admin",
+ "op": "add_activity",
+ "truck": "RD230",
+ "act": "trailing_lower",
+ "start": "2026-12-08",
+ "end": "2026-12-08"
+}
