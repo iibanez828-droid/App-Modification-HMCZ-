@@ -1,0 +1,20 @@
+{
+ "kind": "task",
+ "ts": "2026-12-08T06:38:26.832925+00:00",
+ "user": "admin",
+ "truck": "RD228",
+ "act": "trailing_assy",
+ "updates": [
+  {
+   "task_id": "_ACTIVITY_",
+   "progress": 100,
+   "actual_mh": 0.0,
+   "supervisor": "Administrator user",
+   "technicians": "",
+   "date": "2026-12-08",
+   "remarks": "",
+   "status": "done"
+  }
+ ],
+ "comment": ""
+}
