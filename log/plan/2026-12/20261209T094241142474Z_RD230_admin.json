@@ -1,0 +1,29 @@
+{
+ "kind": "plan",
+ "ts": "2026-12-09T09:42:41.142474+00:00",
+ "user": "admin",
+ "truck": "RD230",
+ "changes": [
+  {
+   "act": "high_arch",
+   "fc_start": "2026-12-09",
+   "fc_end": "2026-12-11",
+   "base_start": "2026-12-09",
+   "base_end": "2026-12-11"
+  },
+  {
+   "act": "nose_cone",
+   "fc_end": "2026-12-10",
+   "base_end": "2026-12-10"
+  },
+  {
+   "act": "lhs_seat",
+   "fc_start": "2026-12-11",
+   "fc_end": "2026-12-11",
+   "base_start": "2026-12-11",
+   "base_end": "2026-12-11"
+  }
+ ],
+ "reason": "change",
+ "v": 2
+}
